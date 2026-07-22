@@ -1,0 +1,6 @@
+{
+  "name": "Buğlem AI Akademi",
+  "description": "Öğrenciler için günlük çalışma planı, ders takibi, LGS ve ortaokul konu anlatımları, ilerleme analizi ve AI destekli eğitim uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
